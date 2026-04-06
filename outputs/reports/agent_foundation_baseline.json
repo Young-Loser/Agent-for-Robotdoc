@@ -1,0 +1,47 @@
+{
+  "project_name": "robotdoc-rag",
+  "documents": 8,
+  "pages": 1205,
+  "pages_with_clean_text": 1195,
+  "retrieval_best_run": "two_stage",
+  "retrieval_metrics": {
+    "bm25": {
+      "top1_exact_acc": 0.2,
+      "top5_exact_recall": 0.6,
+      "top1_doc_acc": 0.4,
+      "top5_doc_recall": 0.9
+    },
+    "siglip_v1": {
+      "top1_exact_acc": 0.3,
+      "top5_exact_recall": 0.5,
+      "top1_doc_acc": 0.5,
+      "top5_doc_recall": 0.7
+    },
+    "siglip_v2": {
+      "top1_exact_acc": 0.2,
+      "top5_exact_recall": 0.2,
+      "top1_doc_acc": 0.5,
+      "top5_doc_recall": 0.6
+    },
+    "two_stage": {
+      "top1_exact_acc": 0.5,
+      "top5_exact_recall": 0.6,
+      "top1_doc_acc": 0.5,
+      "top5_doc_recall": 0.7
+    }
+  },
+  "generation_summary": {
+    "num_cases": 3,
+    "strategy_counts": {
+      "multi_image_joint": 3
+    },
+    "artifact_path": "/users/xyk/robotdoc-rag/outputs/generator_cases/multistrategy_generator_results.json"
+  },
+  "artifact_inventory": {
+    "rebuild_summary": "/users/xyk/robotdoc-rag/outputs/data_preparation/data_rebuild_summary.json",
+    "retrieval_summary": "/users/xyk/robotdoc-rag/outputs/reports/retrieval_comparison_summary.json",
+    "generation_results": "/users/xyk/robotdoc-rag/outputs/generator_cases/multistrategy_generator_results.json",
+    "retrieval_comparison_csv": "/users/xyk/robotdoc-rag/outputs/reports/retrieval_comparison.csv",
+    "retrieval_best_by_query_csv": "/users/xyk/robotdoc-rag/outputs/reports/retrieval_best_by_query.csv"
+  }
+}

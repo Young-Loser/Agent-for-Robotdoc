@@ -1,0 +1,10 @@
+fastapi
+langgraph
+pandas
+pillow
+pydantic
+rank-bm25
+torch
+transformers
+uvicorn
+qwen-vl-utils

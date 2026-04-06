@@ -1,0 +1,4 @@
+colpali-engine
+paddlex
+pymupdf
+tqdm

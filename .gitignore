@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Local environment and secrets
+.env
+.env.*
+
+# Runtime artifacts
+*.log
+
+# Large local datasets and source documents
+data/raw_pdfs/
+data/pages/
+data/ocr/raw_json/
+
+# Large training and model artifacts
+outputs/checkpoints/
+outputs/siglip_cache/
+outputs/vision_cache/
+outputs/training/
+
+# Generated preview images
+outputs/generator_cases/*.png
